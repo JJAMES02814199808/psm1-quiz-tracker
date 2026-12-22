@@ -1,0 +1,130 @@
+[
+  {
+    "id": 1,
+    "topic": "Accountabilities",
+    "question": "Who is accountable for maximizing the value of the product resulting from the work of the Scrum Team?",
+    "options": [
+      "A) The Scrum Master",
+      "B) The Product Owner",
+      "C) The Developers",
+      "D) The entire Scrum Team"
+    ],
+    "answer": "B",
+    "explanation": "The Product Owner is accountable for maximizing the value of the product. How this is done may vary widely across organizations, Scrum Teams, and individuals."
+  },
+  {
+    "id": 2,
+    "topic": "Events",
+    "question": "What is the maximum time-box for a Daily Scrum?",
+    "options": [
+      "A) 15 minutes",
+      "B) 30 minutes",
+      "C) 15 minutes for a two-week Sprint, scaled up for longer Sprints",
+      "D) As long as needed to resolve all blockers"
+    ],
+    "answer": "A",
+    "explanation": "The Daily Scrum is always a 15-minute event for the Developers of the Scrum Team, regardless of Sprint length."
+  },
+  {
+    "id": 3,
+    "topic": "Artifacts & Commitments",
+    "question": "What is the commitment associated with the Product Backlog?",
+    "options": [
+      "A) Definition of Done",
+      "B) Sprint Goal",
+      "C) Product Goal",
+      "D) Release Plan"
+    ],
+    "answer": "C",
+    "explanation": "Each artifact contains a commitment to ensure transparency and focus: Product Backlog -> Product Goal; Sprint Backlog -> Sprint Goal; Increment -> Definition of Done."
+  },
+  {
+    "id": 4,
+    "topic": "Events",
+    "question": "Who is required to attend the Daily Scrum?",
+    "options": [
+      "A) The Developers and the Scrum Master",
+      "B) The entire Scrum Team",
+      "C) The Developers",
+      "D) The Developers and the Product Owner"
+    ],
+    "answer": "C",
+    "explanation": "The Daily Scrum is an event for the Developers. If the Product Owner or Scrum Master are actively working on items in the Sprint Backlog, they participate as Developers."
+  },
+  {
+    "id": 5,
+    "topic": "Sprint Rules",
+    "question": "Who has the authority to cancel a Sprint?",
+    "options": [
+      "A) The Scrum Master",
+      "B) The Developers",
+      "C) Key Stakeholders",
+      "D) The Product Owner"
+    ],
+    "answer": "D",
+    "explanation": "A Sprint could be cancelled if the Sprint Goal becomes obsolete. Only the Product Owner has the authority to cancel the Sprint."
+  },
+  {
+    "id": 6,
+    "topic": "Artifacts & Commitments",
+    "question": "When is a Product Backlog item considered complete and part of an Increment?",
+    "options": [
+      "A) At the end of the Sprint during the Sprint Review",
+      "B) When the Product Owner accepts it",
+      "C) The moment it meets the Definition of Done",
+      "D) When all coding tasks are finished"
+    ],
+    "answer": "C",
+    "explanation": "The moment a Product Backlog item meets the Definition of Done, an Increment is born. Multiple Increments may be created within a Sprint."
+  },
+  {
+    "id": 7,
+    "topic": "Accountabilities",
+    "question": "How many people should ideally be on a Scrum Team?",
+    "options": [
+      "A) 3 to 9 Developers, plus SM and PO",
+      "B) 10 or fewer people in total",
+      "C) Exactly 7 plus or minus 2",
+      "D) At least 5 people"
+    ],
+    "answer": "B",
+    "explanation": "The 2020 Scrum Guide states that a Scrum Team is small enough to remain nimble and large enough to complete significant work within a Sprint, typically 10 or fewer people."
+  },
+  {
+    "id": 8,
+    "topic": "Empiricism & Values",
+    "question": "What are the three pillars of empiricism in Scrum?",
+    "options": [
+      "A) Planning, Execution, Review",
+      "B) Commitment, Focus, Openness",
+      "C) Transparency, Inspection, Adaptation",
+      "D) Respect, Courage, Transparency"
+    ],
+    "answer": "C",
+    "explanation": "Scrum is founded on empiricism and lean thinking. The three empirical pillars are Transparency, Inspection, and Adaptation."
+  },
+  {
+    "id": 9,
+    "topic": "Events",
+    "question": "What is the time-box for Sprint Planning in a one-month Sprint?",
+    "options": [
+      "A) Maximum of 4 hours",
+      "B) Maximum of 8 hours",
+      "C) Minimum of 8 hours",
+      "D) Maximum of 2 hours"
+    ],
+    "answer": "B",
+    "explanation": "Sprint Planning is time-boxed to a maximum of eight hours for a one-month Sprint. For shorter Sprints, the event is usually shorter."
+  },
+  {
+    "id": 10,
+    "topic": "Accountabilities",
+    "question": "True or False: The Scrum Master is a project manager who assigns daily tasks to the Developers.",
+    "options": [
+      "A) True",
+      "B) False"
+    ],
+    "answer": "B",
+    "explanation": "False. Scrum Teams are self-managing, meaning they internally decide who does what, when, and how. The Scrum Master is a true leader who serves the Scrum Team and organization."
+  }
+]
